@@ -1,8 +1,11 @@
-days = 0
-temperature = float(input())
+import sys
 
-while temperature < 22:
+days = 0
+
+for line in sys.stdin:
+    temperature = float(line)
+    if temperature >= 22:
+        break
     days += 1
-    temperature = float(input())
 
 print(days // 7)
