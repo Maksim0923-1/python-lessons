@@ -1,3 +1,3 @@
-text = "Аууууу!"
+text = "Ауууууу!"
 print(text)
 print(text)

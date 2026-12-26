@@ -1,1 +1,1 @@
-raise Exception(planet)
+answer = planet
